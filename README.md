@@ -1,236 +1,161 @@
 
-<!-- ======================================================= -->
-<!-- ABDULSAMAD MOHAMED HUSSEIN | GITHUB PROFILE README     -->
-<!-- ======================================================= -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B1A,45:312E81,100:06B6D4&height=230&section=header&text=ABDULSAMAD%20MOHAMED%20HUSSEIN&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=ASPIRING%20AI%20SYSTEMS%20ENGINEER%20%7C%20PYTHON%20DEVELOPER&descSize=15&descAlignY=59&animation=fadeIn" width="100%" />
+<img src="assets/profile-banner.gif" width="100%" alt="Abdulsamad AI Engineer Banner">
 
-<a href="https://github.com/AbdulsamadMohamedHussein">
-<img src="https://komarev.com/ghpvc/?username=AbdulsamadMohamedHussein&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS" />
-</a>
-<a href="https://github.com/AbdulsamadMohamedHussein?tab=followers">
-<img src="https://img.shields.io/github/followers/AbdulsamadMohamedHussein?style=for-the-badge&color=7C3AED&label=FOLLOWERS" />
-</a>
-<a href="https://github.com/AbdulsamadMohamedHussein?tab=repositories">
-<img src="https://img.shields.io/badge/FOCUS-AI%20ENGINEERING-06B6D4?style=for-the-badge" />
-</a>
+# ABDULSAMAD MOHAMED HUSSEIN
 
-### Building the foundations of intelligent systems.
+### AI SYSTEMS ENGINEER | PYTHON DEVELOPER | MACHINE LEARNING
 
-*Learn deeply. Build consistently. Improve endlessly.*
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Intelligent+Systems;Learning+Deep+Learning+%26+Computer+Vision;Exploring+LLMs+%26+RAG;Developing+AI+Agents;Turning+Ideas+Into+Engineering+Projects" />
 
 </div>
 
 ---
 
-## 🧠 ABOUT ME
+## ABOUT ME
 
-Hi! I'm **Abdulsamad Mohamed Hussein**.
+Hi, I'm **Abdulsamad Mohamed Hussein**.
 
-I'm on a structured journey to become an AI Systems Engineer, developing practical skills in programming, machine learning, software engineering, and intelligent applications.
+I'm pursuing a Bachelor's degree in Artificial Intelligence and building my engineering skills through practical projects and structured learning.
 
-I believe in learning by building. Rather than simply studying concepts, I document my progress, develop projects, solve problems, and continuously improve my engineering skills.
+My interests include:
 
-**My main areas of interest:**
+- Artificial Intelligence
+- Machine Learning
+- Deep Learning
+- Computer Vision
+- Large Language Models
+- Retrieval-Augmented Generation
+- AI Agents
+- Production AI Engineering
 
-- Artificial Intelligence and Machine Learning
-- Deep Learning and Neural Networks
-- Python and Software Engineering
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- AI Agents and Automation
-- Backend Development and APIs
-- Production AI and MLOps
+My philosophy:
+
+**Learn → Practice → Build → Document → Improve.**
 
 ---
 
-## ⚡ MY TECHNOLOGY STACK
-
-<div align="center">
+## TECHNOLOGY STACK
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,js,html,css,sql&theme=dark" />
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### AI, Machine Learning & Data Science
+### AI and Machine Learning
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" />
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" />
+### Tools and Engineering
 
-### Development & Engineering Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker,fastapi&theme=dark" />
-
-</div>
-
-*My stack is continuously evolving as I progress through my learning roadmap.*
-
----
-
-## 🚀 FEATURED PROJECTS
-
-These are selected projects from my learning and development journey.
-
-### 01. AI Systems Engineering – 14-Month Roadmap
-
-<a href="https://github.com/AbdulsamadMohamedHussein/AI-Systems-Engineering-14-Months">
-<img src="https://img.shields.io/badge/EXPLORE_PROJECT-0D1117?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-A structured learning and development programme covering:
-
-- Python and programming foundations
-- Mathematics and data engineering
-- Machine learning and deep learning
-- Transformers and LLM engineering
-- RAG systems and AI agents
-- Production AI and MLOps
-- Final engineering capstone
-
-### 02. Student Performance Prediction
-
-<a href="https://github.com/AbdulsamadMohamedHussein/student-performance-prediction">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-0D1117?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-A machine learning project exploring predictive modelling and student performance analysis.
-
-### 03. Spotify Analysis & Popularity Prediction
-
-<a href="https://github.com/AbdulsamadMohamedHussein/spotify-analysis-popularity-prediction">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-0D1117?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-A data science project focused on music data exploration and popularity prediction.
-
-### 04. Digital Image Processing
-
-<a href="https://github.com/AbdulsamadMohamedHussein/Digital-Image-Processing-Project">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-0D1117?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-Practical exploration of image analysis and digital image processing techniques.
-
-### 05. Python Data Science Journey
-
-<a href="https://github.com/AbdulsamadMohamedHussein/python-data-science-journey">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-0D1117?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-A practical learning record covering NumPy, Pandas, Matplotlib, and data science workflows.
-
-### 06. Anka Hospital Website
-
-<a href="https://github.com/AbdulsamadMohamedHussein/anka-hospital-website">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-0D1117?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-A web development project demonstrating frontend development and practical implementation.
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode)
 
 ---
 
-## 📊 GITHUB ANALYTICS
+## FEATURED PROJECTS
+
+### 1. AI Systems Engineering Roadmap
+
+[View Repository](https://github.com/AbdulsamadMohamedHussein/AI-Systems-Engineering-14-Months)
+
+A structured 14-month engineering programme covering programming, mathematics, machine learning, deep learning, LLMs, RAG and AI agents.
+
+### 2. Student Performance Prediction
+
+[View Repository](https://github.com/AbdulsamadMohamedHussein/student-performance-prediction)
+
+Machine learning project focused on predictive modelling and student performance analysis.
+
+### 3. Spotify Analysis and Popularity Prediction
+
+[View Repository](https://github.com/AbdulsamadMohamedHussein/spotify-analysis-popularity-prediction)
+
+Data analysis and machine learning applied to music popularity prediction.
+
+### 4. Digital Image Processing
+
+[View Repository](https://github.com/AbdulsamadMohamedHussein/Digital-Image-Processing-Project)
+
+Practical image processing and computer vision development.
+
+### 5. Python Data Science Journey
+
+[View Repository](https://github.com/AbdulsamadMohamedHussein/python-data-science-journey)
+
+Hands-on Python, NumPy, Pandas and Matplotlib learning.
+
+---
+
+## GITHUB STATISTICS
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AbdulsamadMohamedHussein&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=A78BFA&text_color=E2E8F0&rank_icon=github" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=AbdulsamadMohamedHussein&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulsamadMohamedHussein&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=E2E8F0" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulsamadMohamedHussein&layout=compact&theme=tokyonight&hide_border=true" />
 
-<br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=AbdulsamadMohamedHussein&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=A78BFA&currStreakLabel=22D3EE" />
+<img width="75%" src="https://streak-stats.demolab.com?user=AbdulsamadMohamedHussein&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-## 🐍 CONTRIBUTION SNAKE
+## CONTRIBUTION SNAKE
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/AbdulsamadMohamedHussein/AbdulsamadMohamedHussein/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake" />
+<img src="https://raw.githubusercontent.com/AbdulsamadMohamedHussein/AbdulsamadMohamedHussein/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake">
 
 </div>
 
 ---
 
-## 👾 PAC-MAN CONTRIBUTION GAME
+## PAC-MAN CONTRIBUTION GAME
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/AbdulsamadMohamedHussein/AbdulsamadMohamedHussein/output/pacman-contribution-graph-dark.svg" width="100%" alt="Animated Pac-Man contribution graph" />
+<img src="https://pacman.abozanona.me?username=AbdulsamadMohamedHussein" width="100%" alt="Pac-Man contribution graph">
 
 </div>
 
 ---
 
-## 🎯 MY 14-MONTH ENGINEERING JOURNEY
+## MY LEARNING JOURNEY
 
-| Month | Learning Focus |
-|---|---|
-| 01 | Python Foundations |
-| 02 | Software Engineering |
-| 03 | Mathematics |
-| 04 | Data Engineering |
-| 05 | Machine Learning |
-| 06 | Advanced Machine Learning |
-| 07 | Neural Networks |
-| 08 | PyTorch and Transformers |
-| 09 | LLM Engineering |
-| 10 | RAG Engineering |
-| 11 | AI Agents |
-| 12 | AI Systems Engineering |
-| 13 | Production MLOps |
-| 14 | Final Capstone |
+Currently building foundations in:
 
-**My development philosophy:**
-
-`LEARN → PRACTICE → BUILD → DOCUMENT → DEPLOY → IMPROVE`
+- Python programming and software engineering
+- Mathematics for Artificial Intelligence
+- Machine Learning
+- Neural Networks
+- Deep Learning with PyTorch
+- Computer Vision
+- LLM Engineering
+- RAG Systems
+- AI Agents
+- Production MLOps
 
 ---
 
-## 📅 CONSISTENCY & DEVELOPMENT
+## CONNECT WITH ME
 
-I use GitHub to document meaningful progress throughout my engineering journey.
-
-My focus is on:
-
-- Writing clean and understandable code.
-- Completing practical programming exercises.
-- Building projects instead of only following tutorials.
-- Documenting lessons and technical discoveries.
-- Developing solutions to real-world problem and solutions also .
-- Improving my ability to design complete AI systems.
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/AbdulsamadMohamedHussein)
 
 ---
-
-## 🤝 LET'S CONNECT
 
 <div align="center">
 
-<a href="https://github.com/AbdulsamadMohamedHussein">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+### BUILD. LEARN. ENGINEER. REPEAT.
 
-<a href="mailto:abdulsamadmohamed09@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<br/><br/>
-
-**Interested in AI engineering, machine learning, software development, and collaborative projects.**
-
-<br/>
-
-*Let's build something meaningful.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:312E81,100:080B1A&height=120&section=footer" width="100%" />
+*My journey towards becoming an AI Systems Engineer.*
 
 </div>
