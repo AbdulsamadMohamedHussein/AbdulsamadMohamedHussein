@@ -206,7 +206,7 @@ My focus is on:
 - Completing practical programming exercises.
 - Building projects instead of only following tutorials.
 - Documenting lessons and technical discoveries.
-- Developing solutions to real-world problems.
+- Developing solutions to real-world problem and solutions also .
 - Improving my ability to design complete AI systems.
 
 ---
