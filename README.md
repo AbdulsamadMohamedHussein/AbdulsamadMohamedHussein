@@ -91,7 +91,7 @@ Practical image processing and computer vision development.
 
 [View Repository](https://github.com/AbdulsamadMohamedHussein/python-data-science-journey)
 
-Hands-on Python, NumPy, Pandas and Matplotlib learning.
+Hands-on Python, NumPy, Pandas and Matplotlib learning. and all other python libraries
 
 ---
 
