@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-banner.gif" width="100%" alt="Abdulsamad Mohamed Hussein — AI Systems Engineer"/>
+<img src="assets/banner.svg" width="100%" alt="Abdulsamad Mohamed Hussein — AI Systems Engineer"/>
 
 # ABDULSAMAD MOHAMED HUSSEIN
 
@@ -13,7 +13,7 @@
 <img src="https://komarev.com/ghpvc/?username=AbdulsamadMohamedHussein&label=PROFILE+VIEWS&color=00D9FF&style=for-the-badge" alt="Profile views"/>
 <img src="https://img.shields.io/github/followers/AbdulsamadMohamedHussein?label=FOLLOWERS&style=for-the-badge&color=8957E5" alt="Followers"/>
 <img src="https://img.shields.io/github/stars/AbdulsamadMohamedHussein?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=00C4CC" alt="Stars"/>
-<img src="https://img.shields.io/badge/REPOSITORIES-23-16A34A?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAbdulsamadMohamedHussein&query=%24.public_repos&label=REPOSITORIES&style=for-the-badge&color=16A34A&logo=github&logoColor=white" alt="Repositories"/>
 
 <br/>
 
@@ -24,7 +24,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,100:8957E5&height=3" width="100%" alt="divider"/>
+<img src="assets/divider.svg" width="100%" alt="divider"/>
 
 # 👨‍💻 ABOUT ME
 
@@ -33,6 +33,8 @@ Hi, I'm **Abdulsamad Mohamed Hussein** — an Artificial Intelligence student an
 I am pursuing a Bachelor's degree in Artificial Intelligence and building my engineering skills through practical projects, structured learning, experimentation and consistent documentation.
 
 I believe strong AI engineering is built on strong software engineering. So I focus on writing clean Python, designing maintainable systems and understanding the fundamentals beneath every library.
+
+Right now my main build is **[TrafficMind Kenya](https://github.com/AbdulsamadMohamedHussein/trafficmind-kenya)** — a real-time traffic intelligence platform for Nairobi that connects a React + MapLibre frontend to a FastAPI / PostgreSQL backend, live traffic and weather APIs, and a machine-learning congestion model.
 
 ### 🎯 Engineering Philosophy
 
@@ -65,7 +67,7 @@ I believe strong AI engineering is built on strong software engineering. So I fo
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,100:8957E5&height=3" width="100%" alt="divider"/>
+<img src="assets/divider.svg" width="100%" alt="divider"/>
 
 # 🛠️ TECHNOLOGY STACK
 
@@ -124,9 +126,26 @@ I believe strong AI engineering is built on strong software engineering. So I fo
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,100:8957E5&height=3" width="100%" alt="divider"/>
+<img src="assets/divider.svg" width="100%" alt="divider"/>
 
 # 🚀 FEATURED PROJECTS
+
+<a href="https://github.com/AbdulsamadMohamedHussein/trafficmind-kenya">
+<img src="assets/trafficmind.svg" width="100%" alt="TrafficMind Kenya — real-time traffic intelligence for Nairobi"/>
+</a>
+
+### 🚦 TrafficMind Kenya — Real-Time Traffic Intelligence
+
+A full-stack traffic platform for Nairobi roads: interactive 2D/3D maps, live congestion colouring, turn-by-turn routing with route options, departure-time planning, weather / air-quality / daylight context along the route, nearby emergency services, and machine-learning travel-time prediction.
+
+- **Frontend:** React + TypeScript + Vite, MapLibre GL with terrain and a 3D fly-through
+- **Backend:** FastAPI, SQLAlchemy, PostgreSQL, Alembic migrations
+- **Data:** OSRM & Google Routes routing, TomTom live flow, Open-Meteo weather and air quality, OpenStreetMap / Overpass landmarks
+- **ML:** segment-level congestion model with a Kenya-trained model path, plus a documented data-readiness check before training
+
+[**Explore the repository →**](https://github.com/AbdulsamadMohamedHussein/trafficmind-kenya)
+
+<img src="assets/divider.svg" width="100%" alt="divider"/>
 
 <table>
 <tr>
@@ -200,7 +219,7 @@ Hands-on Python programming, NumPy, Pandas, Matplotlib and other data science li
 
 Browse every repository, experiment and engineering note.
 
-<img src="https://img.shields.io/badge/23_Repositories-181717?style=flat-square&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAbdulsamadMohamedHussein&query=%24.public_repos&label=Repositories&style=flat-square&color=181717&logo=github&logoColor=white"/>
 <img src="https://img.shields.io/badge/Keep_Building-00D9FF?style=flat-square"/>
 
 [**View all repositories →**](https://github.com/AbdulsamadMohamedHussein?tab=repositories)
@@ -209,7 +228,7 @@ Browse every repository, experiment and engineering note.
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,100:8957E5&height=3" width="100%" alt="divider"/>
+<img src="assets/divider.svg" width="100%" alt="divider"/>
 
 # 📊 GITHUB ANALYTICS
 
@@ -225,27 +244,36 @@ Browse every repository, experiment and engineering note.
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,100:8957E5&height=3" width="100%" alt="divider"/>
+<img src="assets/divider.svg" width="100%" alt="divider"/>
 
-# 📈 CONTRIBUTION ACTIVITY
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AbdulsamadMohamedHussein&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph"/>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,100:8957E5&height=3" width="100%" alt="divider"/>
-
-# 🏆 GITHUB TROPHIES
+# 📈 CONTRIBUTION BREAKDOWN
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=AbdulsamadMohamedHussein&theme=tokyonight&no-frame=true&column=7&margin-w=10&margin-h=10" alt="GitHub trophies"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AbdulsamadMohamedHussein&theme=tokyonight" alt="Repositories per language"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AbdulsamadMohamedHussein&theme=tokyonight" alt="Most committed languages"/>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,100:8957E5&height=3" width="100%" alt="divider"/>
+<img src="assets/divider.svg" width="100%" alt="divider"/>
+
+# 🏆 GITHUB HIGHLIGHTS
+
+<div align="center">
+
+<img src="https://img.shields.io/github/followers/AbdulsamadMohamedHussein?label=FOLLOWERS&style=for-the-badge&color=00D9FF&logo=github&logoColor=white" alt="Followers"/>
+<img src="https://img.shields.io/github/stars/AbdulsamadMohamedHussein?affiliations=OWNER%2CCOLLABORATOR&label=STARS%20EARNED&style=for-the-badge&color=8957E5&logo=github&logoColor=white" alt="Stars earned"/>
+<img src="https://img.shields.io/github/commit-activity/y/AbdulsamadMohamedHussein/AbdulsamadMohamedHussein?label=COMMITS%20THIS%20YEAR&style=for-the-badge&color=00C4CC&logo=git&logoColor=white" alt="Commits this year"/>
+
+<br/>
+
+<img src="https://img.shields.io/github/issues-pr/AbdulsamadMohamedHussein/AbdulsamadMohamedHussein?label=PULL%20REQUESTS&style=for-the-badge&color=FF6F00&logo=git&logoColor=white" alt="Pull requests"/>
+<img src="https://img.shields.io/github/last-commit/AbdulsamadMohamedHussein/AbdulsamadMohamedHussein?label=LAST%20COMMIT&style=for-the-badge&color=16A34A&logo=git&logoColor=white" alt="Last commit"/>
+<img src="https://img.shields.io/github/languages/top/AbdulsamadMohamedHussein/trafficmind-kenya?label=TOP%20LANGUAGE&style=for-the-badge&color=4F7CFF&logo=github&logoColor=white" alt="Top language"/>
+
+</div>
+
+<img src="assets/divider.svg" width="100%" alt="divider"/>
 
 # 🐍 CONTRIBUTION SNAKE & 👾 PAC-MAN
 
@@ -259,7 +287,7 @@ Browse every repository, experiment and engineering note.
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,100:8957E5&height=3" width="100%" alt="divider"/>
+<img src="assets/divider.svg" width="100%" alt="divider"/>
 
 # 💬 DEVELOPER QUOTE
 
@@ -269,7 +297,7 @@ Browse every repository, experiment and engineering note.
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,100:8957E5&height=3" width="100%" alt="divider"/>
+<img src="assets/divider.svg" width="100%" alt="divider"/>
 
 # 🧠 MY LEARNING JOURNEY
 
@@ -291,7 +319,7 @@ Browse every repository, experiment and engineering note.
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,100:8957E5&height=3" width="100%" alt="divider"/>
+<img src="assets/divider.svg" width="100%" alt="divider"/>
 
 # 🎯 2026 ENGINEERING GOALS
 
@@ -306,7 +334,7 @@ Browse every repository, experiment and engineering note.
 - [ ] Create production-ready AI engineering projects
 - [ ] Maintain consistent GitHub documentation
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,100:8957E5&height=3" width="100%" alt="divider"/>
+<img src="assets/divider.svg" width="100%" alt="divider"/>
 
 # 🤝 CONNECT WITH ME
 
@@ -338,4 +366,4 @@ Browse every repository, experiment and engineering note.
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8957E5,100:00D9FF&height=120&section=footer" width="100%" alt="footer"/>
+<img src="assets/footer.svg" width="100%" alt="footer"/>
