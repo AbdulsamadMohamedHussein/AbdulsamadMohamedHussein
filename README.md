@@ -34,7 +34,7 @@ I am pursuing a Bachelor's degree in Artificial Intelligence and building my eng
 
 I believe strong AI engineering is built on strong software engineering. So I focus on writing clean Python, designing maintainable systems and understanding the fundamentals beneath every library.
 
-Right now my main build is **[TrafficMind Kenya](https://github.com/AbdulsamadMohamedHussein/trafficmind-kenya)** — a real-time traffic intelligence platform for Nairobi that connects a React + MapLibre frontend to a FastAPI / PostgreSQL backend, live traffic and weather APIs, and a machine-learning congestion model.
+Right now my main build is **[TrafficMind Kenya](https://github.com/AbdulsamadMohamedHussein/trafficmind-kenya)** — a real-time traffic intelligence platform for Nairobi that connects a React + MapLibre frontend to a FastAPI / PostgreSQL backend, live traffic, incident and weather APIs, and a machine-learning congestion model.
 
 ### 🎯 Engineering Philosophy
 
@@ -136,11 +136,12 @@ Right now my main build is **[TrafficMind Kenya](https://github.com/AbdulsamadMo
 
 ### 🚦 TrafficMind Kenya — Real-Time Traffic Intelligence
 
-A full-stack traffic platform for Nairobi roads: interactive 2D/3D maps, live congestion colouring, turn-by-turn routing with route options, departure-time planning, weather / air-quality / daylight context along the route, nearby emergency services, and machine-learning travel-time prediction.
+A full-stack traffic platform for Nairobi roads: interactive 2D/3D maps, live congestion colouring, reported incidents on your route, turn-by-turn routing with route options, departure-time planning, weather / air-quality / daylight context along the way, nearby emergency services, regulated fuel cost with CO₂, and machine-learning travel-time prediction.
 
 - **Frontend:** React + TypeScript + Vite, MapLibre GL with terrain and a 3D fly-through
-- **Backend:** FastAPI, SQLAlchemy, PostgreSQL, Alembic migrations
-- **Data:** OSRM & Google Routes routing, TomTom live flow, Open-Meteo weather and air quality, OpenStreetMap / Overpass landmarks
+- **Backend:** FastAPI, SQLAlchemy, PostgreSQL, Alembic migrations, 143 passing tests
+- **Data:** OSRM & Google Routes routing, TomTom live flow and Traffic Incidents, Open-Meteo weather and air quality, OpenStreetMap / Overpass landmarks, EPRA regulated fuel prices
+- **Honest by design:** congestion colours and incidents come from provider readings, forecasts from benchmark datasets are labelled as demo, and a model only claims to be Kenyan once real observations are captured
 - **ML:** segment-level congestion model with a Kenya-trained model path, plus a documented data-readiness check before training
 
 [**Explore the repository →**](https://github.com/AbdulsamadMohamedHussein/trafficmind-kenya)
